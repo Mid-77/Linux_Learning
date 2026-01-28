@@ -1,0 +1,58 @@
+# Linux Command Reference - Created on 2026-01-23
+# Author: mid77
+
+1.( pwd )      (Print Working Directory) Show current path
+.
+2.( ls )       (List) Show files. 
+                                      /Flags:/  -l (long detail), -a (all including hidden), -h (human readable).
+
+3.( mkdir )    (Make Directory) Create folder.
+                                      /Flags:/  -p (parents: create nested folders), -v (verbose: explain steps).
+
+4.( cd )       (Change Directory) Navigation.
+                                      /Shortcuts/  ~ (home), .. (back), - (previous).
+
+5.( rm )       (Remove) Delete files or folders.
+                                      /Flags:/ -r (recursive: delete folders), -v (verbose), -f (force).
+
+6.( touch )     Create an empty file.
+                                     /ex:/ touch file1.txt
+
+7.( clear )     Clear the screen first to see clearly
+
+8.( cat )       Display the content of your new reference file
+                                     /ex:/ cat file1.txt
+
+
+# Pro Tip: Use 'man [command]' to read the manual.
+
+# Nano Editor Shortcuts :
+
+^ (Caret) = Ctrl .. Keypoard Taste
+M         = Alt  .. Keypoard Taste
+
+# Nano Shortcuts Reference
+# Note: 
+     # ^ (Caret) symbol  means ( Ctrl ) key
+     # M- means                ( Alt )  key
+
+SHORTCUT       NAME            FUNCTION
+---------------------------------------------------------------------------
+^G             Get Help        Open the built-in help manual
+^X             Exit            Close the editor (prompts to save if changed)
+^O             Write Out       Save the current changes to the file
+^R             Read File       Insert another file into the current one
+^W             Where Is        Search for a specific word or phrase
+^\             Replace         Search and replace text
+^K             Cut             Cut the current line (stores in buffer)
+^U             Paste           Paste the text from the cut buffer
+^T             Execute         Run an external command and insert output
+^J             Justify         Align the paragraph to fit the screen
+^C             Location        Show current line and column number
+^/             Go To Line      Jump directly to a specific line number
+
+M-U            Undo            Undo the last action (Alt + U)
+M-E            Redo            Redo the last undone action (Alt + E)
+M-A            Set Mark        Start selecting a block of text
+M-6            Copy            Copy the selected text (Alt + 6)
+---------------------------------------------------------------------------
